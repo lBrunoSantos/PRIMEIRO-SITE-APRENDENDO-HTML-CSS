@@ -1,0 +1,37 @@
+body {
+    background-color: rgb(57, 52, 52);
+}
+
+h1 {
+    color: aliceblue;
+}
+
+h2 {
+    color: aliceblue;
+}
+
+td {
+    color: aliceblue;
+}
+
+li {
+    color: aliceblue;
+}
+
+th {
+    color: aliceblue;
+}
+
+a {
+    color: aliceblue;
+}
+
+.center {
+    text-align: center;
+}
+
+nav {
+    text-align: center;
+    background-color: black;
+
+}

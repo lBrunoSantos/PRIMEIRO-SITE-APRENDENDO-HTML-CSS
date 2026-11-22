@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulário</title>
+</head>
+
+<body>
+    <h1>Formulário</h1>
+
+    <form>
+        <!--LEGENDA PARA NOME-->
+        <label for="camponome">nome:</label>
+        <input ID="camponome" type="text" placeholder="digite seu nome" required>
+
+        <br><br>
+        <!--LEGENDA PARA SENHA-->
+        <label for="Senha">Senha:</label>
+        <input ID="senha" type="password" placeholder="digite sua senha" required>
+
+        <br><br>
+        <!--LEGENDA PARA GMAIL-->
+        <label for="email">Gmail:</label>
+        <input ID="email" type="email" placeholder="digite seu email" required>
+
+        <hr>
+
+        <h2>sexo?</h2>
+
+        <!--HOMEN-->
+        <input type="radio" id="macho" name="sexuliadade" value="masculino">
+        <label for="macho">masculino</label>
+
+        <!--MULHER-->
+        <br>
+        <input type="radio" id="muie" name="sexuliadade" value="feminino">
+        <label for="muie">feminino</label>
+
+        <!--FAÇO-->
+        <BR>
+        <input type="radio" id="faço" name="sexuliadade" value="faço">
+        <label for="faço">faço</label>
+        <br>
+        <hr>
+        <!--CHECKBOX-->
+        <h2>qual seu tipo</h2>
+
+        <input type="checkbox" id="ruiva" name="preferencias" value="ruiva">
+        <label for="ruiva">RUIVINHA</label>
+        <br>
+
+        <input type="checkbox" id="loira" name="preferencias" value="loira">
+        <label for="loira">LOIRINHA</label>
+        <br>
+
+        <input type="checkbox" id="morena" name="preferencias" value="morena">
+        <label for="morena">MORENINHA</label>
+        <br>
+
+        <input type="checkbox" id="gotica" name="preferencias" value="gotica">
+        <label for="gotica">GOTICA</label>
+        <BR>
+
+        <input type="checkbox" id="furq" name="preferencias" value="furq">
+        <label for="furq">FURQ DELICIA</label>
+        <br><img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAf_IFKDcXVWxsu8gyC_uhtB9xxmjEmACYb1FpuN0EwQ&s=10"
+            width="90">
+
+        <hr>
+
+        <!--CAMPO SELECT-->
+        <H2>qual seu elo ?</H2>
+        <select name="elo">
+            <option selected disabled value="">selecione seu elo</option>
+            <option value="ferro">ferro 1</option>
+            <option value="ferro">ferro 2</option>
+            <option value="ferro">ferro 3</option>
+            <option value="bronze">bronze 1</option>
+            <option value="bronze">bronze 2</option>
+            <option value="bronze">bronze 3</option>
+        </select>
+        <hr>
+        <!--CAMPO DE TEXTO GRADNE-->
+        <h2>Digite uma mensagem</h2>
+        <textarea name="mensagem" placeholder="digite sua mensagem aqui" rows="6" cols="40"></textarea>
+
+
+        <br><br>
+        <!--LEGENDA PARA ENVIAR O FORMULÁRIO-->
+        <input type="submit" value="Enviar Formulário">
+
+
+    </form>
+    <BR><BR>
+    <button>butao sem funcionamento WOW</button>
+
+    <hr>
+
+
+
+
+
+    <a href="index.html">voltar para a página inicial</a>
+
+</body>
+
+</html>
