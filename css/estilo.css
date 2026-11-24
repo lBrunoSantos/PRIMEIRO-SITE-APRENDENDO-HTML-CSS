@@ -1,5 +1,7 @@
 body {
     background-color: rgb(57, 52, 52);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
 }
 
 
@@ -7,8 +9,10 @@ h2,
 td,
 li,
 th,
-a {
+a,
+p {
     color: aliceblue;
+
 }
 
 h1 {
@@ -16,12 +20,22 @@ h1 {
     text-align: center;
 }
 
+input {
+    background-color: #242424;
+}
+
+label {
+    color: white;
+}
+
 .embaixo {
-    margin-bottom: 10%;
+    margin-top: 40px;
+    display: inline-block
 }
 
 .center {
     text-align: center;
+    ;
 }
 
 .esquerda {
@@ -43,14 +57,29 @@ h1 {
 }
 
 .botao {
-    margin-left: 50%;
+
     background-color: rgb(70, 70, 70);
-    padding: 30px;
-    border-radius: 40px;
+    padding: 20px;
+    border-radius: 33px;
+    border: #242424 5px solid;
     color: #eeeeee;
     text-decoration: none;
+
 }
+
 
 .botao:hover {
     background-color: #242424;
+    padding: 30px;
+    border: #636161 5px solid;
+
+
+}
+
+.vermelho {
+    color: red;
+}
+
+.azul {
+    color: blue;
 }

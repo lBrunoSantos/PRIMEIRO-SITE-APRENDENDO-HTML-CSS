@@ -5,38 +5,83 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DIV</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <style>
+        header {
+            background-color: rgb(4, 46, 83);
+        }
+
+        body {
+            text-align: center;
+        }
+
+        nav {
+            background-color: rgb(99, 121, 219);
+            font-size: 30px;
+            padding: 20px;
+
+        }
+
+        a {
+            text-decoration: none;
+            border: 2px solid;
+            color: rgb(236, 14, 181);
+        }
+
+        .esquerda {
+            float: left;
+            width: 50%;
+            padding: auto;
+            border-right: 2px solid #999;
+            box-sizing: border-box;
+            font-size: 25px;
+            border-bottom: 2px solid #999;
+            background-color: blue
+        }
+
+        .direita {
+            float: right;
+            width: 50%;
+            padding: auto;
+            font-size: 25px;
+            border-bottom: 2px solid #999;
+            background-color: rgb(96, 96, 204)
+        }
+    </style>
 </head>
 
 <body>
-    <div>
+    <header>
         <h1>topo</h1>
         <p>aqui esta localizado a parte do topo</p>
-    </div>
-    <div>
+        <br>
+        <hr>
+    </header>
+    <nav>
         <a href="https://www.youtube.com/@bisteconeee">bisteca</a>
+        <br>
         <a href="https://www.youtube.com/@Tck10">tck</a>
+        <br>
         <a href="https://www.youtube.com/@furq">furq</a>
+        <br>
         <a href="https://www.youtube.com/@Enaldinho">enaldinho</a>
-        <a href="index.html">voltar</a>
-    </div>
-    <div>
+        <br>
+    </nav>
+    <hr>
+    <main class="esquerda">
+        <h2>Coluna</h2>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sequi ipsam blanditiis quasi reiciendis laboriosam
+            error saepe porro officia, itaque iste, eaque, ad fuga mollitia maiores odio dolore consectetur nobis quia.
+        </p>
+    </main>
+
+    <div class="direita">
         <h2>Coluna</h2>
         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sequi ipsam blanditiis quasi reiciendis laboriosam
             error saepe porro officia, itaque iste, eaque, ad fuga mollitia maiores odio dolore consectetur nobis quia.
         </p>
     </div>
-
-    <div>
-        <h2>Coluna</h2>
-        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sequi ipsam blanditiis quasi reiciendis laboriosam
-            error saepe porro officia, itaque iste, eaque, ad fuga mollitia maiores odio dolore consectetur nobis quia.
-        </p>
-    </div>
-
-
-
-
-
+    <a class="botao embaixo" href="index.html">voltar para página inicial</a>
 
 
 </body>
